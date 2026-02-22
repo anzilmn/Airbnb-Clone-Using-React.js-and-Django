@@ -1,0 +1,13 @@
+@import "tailwindcss";
+ 
+@tailwind utilities;
+
+/* Airbnb uses specific fonts, but standard Sans is fine for now */
+body {
+  @apply bg-white text-gray-900 antialiased;
+}
+
+/* Optional: Smooth transitions for the whole app */
+* {
+  @apply transition-colors duration-200;
+}
